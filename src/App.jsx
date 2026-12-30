@@ -185,7 +185,7 @@ function App() {
               </a>
               {/* Download Resume Button */}
 <a
-  href="/Saurav_Kumar_Resume.pdf"
+  href={`${import.meta.env.BASE_URL}Saurav_Kumar_Resume.pdf`}
   download="Saurav_Kumar_Resume.pdf"
   className="rounded-xl border border-purple-500 px-8 py-4 font-semibold text-purple-400 transition duration-300 hover:-translate-y-1 hover:bg-purple-500/10"
 >
